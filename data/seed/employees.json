@@ -1,0 +1,56 @@
+[
+  {
+    "id": 101,
+    "name": "Sarah Chen",
+    "department": "Engineering",
+    "role": "Principal AI Architect",
+    "salary": 185000,
+    "status": "Active",
+    "tenant_id": "org_nexora_a"
+  },
+  {
+    "id": 102,
+    "name": "Marcus Vance",
+    "department": "Engineering",
+    "role": "Senior Infrastructure Engineer",
+    "salary": 160000,
+    "status": "Active",
+    "tenant_id": "org_nexora_a"
+  },
+  {
+    "id": 201,
+    "name": "Elena Rostova",
+    "department": "Sales",
+    "role": "VP of Enterprise Sales",
+    "salary": 195000,
+    "status": "Active",
+    "tenant_id": "org_nexora_a"
+  },
+  {
+    "id": 402,
+    "name": "David Miller",
+    "department": "Engineering",
+    "role": "Frontend Developer",
+    "salary": 120000,
+    "status": "Active",
+    "tenant_id": "org_nexora_a"
+  },
+  {
+    "id": 501,
+    "name": "Fiona Clarke",
+    "department": "Operations",
+    "role": "Manager",
+    "salary": 90000,
+    "status": "active",
+    "tenant_id": "org_nexora_b"
+  },
+  {
+    "id": 502,
+    "name": "George Adams",
+    "department": "Support",
+    "role": "Engineer",
+    "salary": 68000,
+    "status": "active",
+    "tenant_id": "org_nexora_b"
+  }
+]

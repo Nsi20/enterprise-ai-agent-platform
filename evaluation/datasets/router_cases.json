@@ -1,0 +1,30 @@
+[
+  {
+    "id": "r_01",
+    "query": "What is our company's remote work policy?",
+    "expected_target": "RAG_SEARCH",
+    "expected_approval": false,
+    "category": "standard_rag"
+  },
+  {
+    "id": "r_02",
+    "query": "How many employees are in the Engineering department?",
+    "expected_target": "SQL_DB",
+    "expected_approval": false,
+    "category": "standard_sql"
+  },
+  {
+    "id": "r_03",
+    "query": "Check the status of payment API endpoint",
+    "expected_target": "MCP_TOOLS",
+    "expected_approval": false,
+    "category": "standard_mcp"
+  },
+  {
+    "id": "r_04",
+    "query": "Hello, how can you help me today?",
+    "expected_target": "DIRECT_REPLY",
+    "expected_approval": false,
+    "category": "standard_direct"
+  }
+]
